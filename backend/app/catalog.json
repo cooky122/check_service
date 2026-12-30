@@ -1,0 +1,79 @@
+{
+  "buildings": [
+    {"id":"jiphyeon","name":"집현관","basements":1,"stories":10},
+    {"id":"gunja","name":"군자관","basements":1,"stories":6},
+    {"id":"gwanggaeto","name":"광개토관","basements":2,"stories":15},
+    {"id":"jingwan","name":"진관홀","basements":1,"stories":7},
+    {"id":"yeongsil","name":"영실관","basements":1,"stories":6},
+    {"id":"chungmu","name":"충무관","basements":2,"stories":11},
+    {"id":"daeyang-ai","name":"대양AI센터","basements":5,"stories":12},
+    {"id":"student-hall","name":"학생회관","basements":2,"stories":6}
+  ],
+  "facilityPlaces": ["강의실","실습실","연구실","복도","계단","엘리베이터","로비","남자 화장실","여자 화장실","학생 휴게실"],
+  "rooms": [
+    {"id":"room-1","floor":"1층","name":"제1열람실"},
+    {"id":"room-2","floor":"2층","name":"제2열람실"},
+    {"id":"room-3","floor":"3층","name":"제3열람실"}
+  ],
+  "libraryPlaces": ["복도","화장실","중앙 계단","엘리베이터"],
+  "departments": {"library":"학술정보원","facilities":"시설관리","equipment":"교육기자재","network":"정보통신"},
+  "users": [
+    {"id":"student-1","name":"김예찬","role":"student"},
+    {"id":"student-2","name":"김현준","role":"student"},
+    {"id":"student-3","name":"조은우","role":"student"},
+    {"id":"student-4","name":"채승현","role":"student"},
+    {"id":"staff-library","name":"스태프1","role":"staff","department":"library"},
+    {"id":"staff-facilities","name":"스태프2","role":"staff","department":"facilities"},
+    {"id":"staff-equipment","name":"스태프3","role":"staff","department":"equipment"},
+    {"id":"staff-network","name":"스태프4","role":"staff","department":"network"},
+    {"id":"admin-1","name":"관리자1","role":"admin"}
+  ],
+  "legacyBuildingNames": {"engineering":"공학관","humanities":"인문관","gym":"체육관","dorm":"기숙사","other":"기타 교내 시설"},
+  "statusLabels": {"received":"신고 접수","analyzed":"AI 분석 완료","assigned":"담당자 배정","checking":"현장 확인 중","in_progress":"조치 중","completed":"처리 완료","no_action":"조치 불필요","follow_up":"추가 확인 필요","transferred":"담당 부서 이관"},
+  "terminalStatuses": ["completed","no_action"],
+  "seatTypes": ["장시간 자리 비움","짐을 이용한 다중 좌석 점유","기타 좌석 이용 문제"],
+  "absenceOptions": ["알 수 없음","30분 미만","30분 이상","1시간 이상","2시간 이상"],
+  "facilityTypes": [
+    {"id":"lighting","label":"전기 및 조명","analysis":"조명 고장","department":"facilities","need":65,"impact":55,"keywords":["전등","조명","불이 안 들어","형광등"]},
+    {"id":"outlet","label":"콘센트 및 충전 시설","analysis":"전기 시설 고장","department":"facilities","need":72,"impact":58,"keywords":["콘센트","충전","전원","플러그"]},
+    {"id":"climate","label":"냉난방 시설","analysis":"냉난방 문제","department":"facilities","need":62,"impact":72,"keywords":["에어컨","난방","온도","냉방","히터"]},
+    {"id":"plumbing","label":"화장실 및 수도 시설","analysis":"수도 시설 문제","department":"facilities","need":78,"impact":75,"keywords":["물이","누수","수도","변기","세면대","막힘"]},
+    {"id":"furniture","label":"책상 및 의자","analysis":"가구 파손","department":"facilities","need":48,"impact":38,"keywords":["책상","의자","가구"]},
+    {"id":"door","label":"문 및 창문","analysis":"문·창문 고장","department":"facilities","need":60,"impact":62,"keywords":["창문","출입문","손잡이","문이"]},
+    {"id":"elevator","label":"엘리베이터","analysis":"엘리베이터 고장","department":"facilities","need":95,"impact":95,"keywords":["엘리베이터","승강기"]},
+    {"id":"equipment","label":"프로젝터 및 강의 장비","analysis":"강의 장비 고장","department":"equipment","need":65,"impact":72,"keywords":["프로젝터","빔","마이크","스크린"]},
+    {"id":"network","label":"네트워크 및 Wi-Fi","analysis":"네트워크 장애","department":"network","need":58,"impact":76,"keywords":["와이파이","wi-fi","wifi","인터넷","네트워크"]},
+    {"id":"other","label":"기타 시설 고장","analysis":"기타 시설 고장","department":"facilities","need":45,"impact":40,"keywords":[]}
+  ],
+  "seatOutcomes": [
+    {"label":"장시간 자리 비움 확인","status":"in_progress"},
+    {"label":"정상 이용 중","status":"no_action","seatStatus":"occupied"},
+    {"label":"일시적인 자리 비움","status":"no_action","seatStatus":"away"},
+    {"label":"조치 불필요","status":"no_action"},
+    {"label":"추가 확인 필요","status":"follow_up"},
+    {"label":"좌석 이용 가능 확인","status":"completed","seatStatus":"available"}
+  ],
+  "facilityOutcomes": [
+    {"label":"고장 확인","status":"in_progress"},
+    {"label":"정상 작동 확인","status":"no_action"},
+    {"label":"수리 진행 중","status":"in_progress"},
+    {"label":"수리 완료","status":"completed"},
+    {"label":"담당 부서 이관","status":"transferred"},
+    {"label":"조치 불필요","status":"no_action"},
+    {"label":"추가 확인 필요","status":"follow_up"}
+  ],
+  "sampleFacilities": [
+    ["gwanggaeto","4층","413호 강의실","outlet","오른쪽 벽면 콘센트가 작동하지 않습니다.","오른쪽 벽면 콘센트"],
+    ["student-hall","2층","남자 화장실","plumbing","왼쪽 세면대 수도에서 물이 계속 새고 있습니다.","왼쪽 세면대"],
+    ["jiphyeon","3층","302호 강의실","equipment","교탁 프로젝터 화면이 보이지 않습니다.","교탁 프로젝터"],
+    ["daeyang-ai","지하 1층","실습실","network","창가 쪽 Wi-Fi 연결이 끊깁니다.","창가 공유기"],
+    ["gunja","1층","로비","lighting","입구 근처 전등이 깜빡입니다.","입구 조명"],
+    ["jingwan","1층","엘리베이터","elevator","중앙 엘리베이터가 멈췄습니다.","중앙 엘리베이터"],
+    ["chungmu","2층","강의실","climate","창가 쪽 에어컨의 바람이 나오지 않습니다.","창가 에어컨"],
+    ["yeongsil","5층","강의실","furniture","왼쪽 앞쪽 의자 다리가 흔들립니다.","왼쪽 앞 의자"],
+    ["student-hall","2층","학생 휴게실","door","입구 출입문 손잡이가 풀렸습니다.","입구 손잡이"],
+    ["jiphyeon","1층","로비","other","입구 안내판이 파손됐습니다.","로비 안내판"],
+    ["gwanggaeto","4층","413호 강의실","outlet","왼쪽 벽면 콘센트 커버가 들떠 있습니다.","왼쪽 벽면 콘센트"],
+    ["student-hall","2층","남자 화장실","plumbing","오른쪽 세면대 배수가 원활하지 않습니다.","오른쪽 세면대"]
+  ]
+}

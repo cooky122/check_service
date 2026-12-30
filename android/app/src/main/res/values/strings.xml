@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">세종신문고</string>
+    <string name="title_activity_main">세종신문고</string>
+    <string name="package_name">com.example.sejongreport</string>
+    <string name="custom_url_scheme">com.example.sejongreport</string>
+</resources>

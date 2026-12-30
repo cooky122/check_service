@@ -1,0 +1,19 @@
+import { fileURLToPath, URL } from 'node:url'
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
+
+export default defineConfig({
+  plugins: [react(), tailwindcss()],
+  base: '/',
+  resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
+  build: {
+    rollupOptions: {
+      output: { manualChunks: {
+        charts: ['recharts'],
+        router: ['react-router-dom'],
+        forms: ['react-hook-form', '@hookform/resolvers/zod', 'zod'],
+      } },
+    },
+  },
+})
